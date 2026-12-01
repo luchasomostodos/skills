@@ -11,6 +11,7 @@ Biblioteca del equipo para mantener la identidad de Lucha y los lineamientos de 
 | [flujos-n8n](flujos-n8n/README.md) | Estándar para crear, modificar y revisar workflows en el n8n de Lucha |
 | [readme-github](readme-github/README.md) | Cómo escribir el README de cualquier repositorio en lenguaje simple y sin términos técnicos |
 | [entendimientos-luchantes](entendimientos-luchantes/README.md) | Kit del Entendimiento Luchante: orquestador del EL, finanzas, valorización, impacto, founder, cierre, auditoría y marca para tableros |
+| [content](content/README.md) | Skills para producir contenido de Lucha, comenzando por los videos de lanzamiento de productos y agentes |
 
 Cada carpeta tiene un `README.md` para el equipo. Cada skill tiene además un `SKILL.md`, que contiene las instrucciones que lee el agente. Los README explican la organización; los SKILL dirigen el trabajo.
 
@@ -41,17 +42,23 @@ lucha-skills/
 │   ├── SKILL.md
 │   ├── agents/        # Configuración de presentación del skill
 │   └── references/    # Estructura, lenguaje, revisión
-└── entendimientos-luchantes/
+├── entendimientos-luchantes/
+│   ├── README.md
+│   ├── entendimiento-luchante/   # Orquestador, rúbricas, plantilla y generador
+│   ├── analisis-financiero-el/
+│   ├── valorizacion-luchante/
+│   ├── impacto-luchante/
+│   ├── tribalometro/
+│   ├── saboteadores/
+│   ├── cierre-el/
+│   ├── climpi/
+│   └── lucha-brand/
+└── content/
     ├── README.md
-    ├── entendimiento-luchante/   # Orquestador, rúbricas, plantilla y generador
-    ├── analisis-financiero-el/
-    ├── valorizacion-luchante/
-    ├── impacto-luchante/
-    ├── tribalometro/
-    ├── saboteadores/
-    ├── cierre-el/
-    ├── climpi/
-    └── lucha-brand/
+    └── video-lanzamiento-lucha/
+        ├── README.md
+        ├── SKILL.md
+        └── agents/        # Configuración de presentación del skill
 ```
 
 Las carpetas de recursos también incluyen su propio README. La organización parte de la práctica de [Jibaru/skills](https://github.com/Jibaru/skills), adaptada a una biblioteca compartida y a carpetas por proyecto.
@@ -114,6 +121,7 @@ Usa $interfaz-huascaran para modificar el detalle de misión de Huascarán.
 Usa $flujos-n8n para revisar si los flujos de Chief cumplen el estándar.
 Usa $readme-github para escribir el README de este repositorio.
 Usa $entendimiento-luchante para correr el EL de [empresa].
+Usa $video-lanzamiento-lucha para hacer el video de lanzamiento de este agente.
 ```
 
 Un skill puede seleccionarse por su descripción o invocarse explícitamente. Para que las reglas de identidad estén presentes al trabajar en una web, añadir este bloque al `AGENTS.md` del proyecto, conservando sus instrucciones existentes:
